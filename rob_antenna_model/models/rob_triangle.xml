@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco>
+  <option gravity="0 0 0" timestep="0.5" impratio="0.1"/>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="1 1 1" rgb2="1 1 1" width="256" height="256" />
+    <mesh file="triangle.STL" scale="2.5 2.5 2.5"/>
+  </asset>
+  <worldbody>
+    <light diffuse=".5 .5 .5" pos="0 0 3" dir="0 0 -1" />
+
+    <body pos="40 3 1" euler="-90 0 0">
+      <joint type="free" />
+      <geom type="mesh" mesh="triangle" rgba="1 1 0 1" mass="100000" />
+    </body>&gt;
+
+  <body pos="2.7125 0 0" euler="0 90 0"><geom type="cylinder" size=".22 2.7125" mass="0.029" /><joint limited="false" type="hinge" axis="-1 0 0" pos="0 0 -2.7125" stiffness="0.2040147569444445" springref="0" damping="0.3531684027777779" /><body /><body pos="0 0 5.425"><geom type="cylinder" size=".22 2.7125" mass="0.024" /><joint limited="false" type="hinge" axis="-1 0 0" pos="0 0 -2.7125" stiffness="0.18800347222222227" springref="0" damping="0.325451388888889" /><body /><body pos="0 0 5.425"><geom type="cylinder" size=".22 2.7125" mass="0.023" /><joint limited="false" type="hinge" axis="-1 0 0" pos="0 0 -2.7125" stiffness="0.17018446180555563" springref="0" damping="0.2946050347222224" /><body /><body pos="0 0 5.425"><geom type="cylinder" size=".22 2.7125" mass="0.021" /><joint limited="false" type="hinge" axis="-1 0 0" pos="0 0 -2.7125" stiffness="0.1523654513888889" springref="0" damping="0.2637586805555556" /><body /><body pos="0 0 5.425"><geom type="cylinder" size=".22 2.7125" mass="0.018000000000000002" /><joint limited="false" type="hinge" axis="-1 0 0" pos="0 0 -2.7125" stiffness="0.13480468750000002" springref="0" damping="0.23335937500000006" /><body /><body pos="0 0 5.425"><geom type="cylinder" size=".22 2.7125" mass="0.016" /><joint limited="false" type="hinge" axis="-1 0 0" pos="0 0 -2.7125" stiffness="0.11698567708333336" springref="0" damping="0.20251302083333342" /><body /><body pos="0 0 5.425"><geom type="cylinder" size=".22 2.7125" mass="0.014" /><joint limited="false" type="hinge" axis="-1 0 0" pos="0 0 -2.7125" stiffness="0.0991666666666667" springref="0" damping="0.17166666666666672" /><body /><body pos="0 0 5.449999999999999"><geom type="cylinder" size=".22 2.7375" mass="0.012" /><joint limited="false" type="hinge" axis="-1 0 0" pos="0 0 -2.7375" stiffness="0.09348524305555558" springref="0" damping="0.1618315972222223" /></body></body></body></body></body></body></body></body></worldbody>
+</mujoco>

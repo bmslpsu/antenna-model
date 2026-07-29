@@ -1,0 +1,18 @@
+# Python dependencies for the MuJoCo antenna simulations + parameter sweep.
+# Tested on Python 3.11 with the versions pinned below (a known-good set).
+# Newer versions generally work; MuJoCo >= 2.1 is required for the native Python bindings.
+mujoco==3.10.0
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.11.0
+pandas==3.0.3
+scikit-learn==1.9.0        # normalized_mutual_info_score (parameter sweep)
+seaborn>=0.13              # heatmap plotting (parameter sweep)
+Pillow>=10.0              # PIL, frame capture
+imageio>=2.37             # write .avi videos
+imageio-ffmpeg>=0.6      # ffmpeg backend for imageio
+glfw==2.10.0             # interactive GUI window (comes with mujoco.glfw)
+PyOpenGL>=3.1            # OpenGL.GL render calls in the GUI scripts
+# NOTE: the interactive GUI scripts (ImpulseSimulation.py, WallFollowingSimulation.py)
+# need a working OpenGL/GLFW context (a display, or a headless GL setup such as EGL/Xvfb).
+# The dataset-generation scripts run headless (GUI2show=False) and do NOT need a display.
